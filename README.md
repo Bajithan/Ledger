@@ -76,6 +76,6 @@ All data stays strictly on your device in a local SQLite database. The Android m
 
 ## License
 
-This repository is licensed under the **[MIT License](LICENSE)** *(placeholder — add your chosen `LICENSE` file before publishing)*.
+This repository is licensed under the **[MIT License](LICENSE)**.
 
 Note: Excel export uses `syncfusion_flutter_xlsio` and `syncfusion_officechart`, which are subject to Syncfusion's Commercial or free Community License terms.
