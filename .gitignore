@@ -1,0 +1,68 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IDEs & Editors
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+
+# Flutter / Dart / Pub
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+.widget_preview/
+
+# Generated code (run `dart run build_runner build --delete-conflicting-outputs`)
+*.g.dart
+*.freezed.dart
+*.drift.dart
+
+# Tests & coverage (excluded from public repo)
+/test/
+/integration_test/
+/coverage/
+
+# Symbolication & obfuscation
+app.*.symbols
+app.*.map.json
+
+# Android build, local config & signing secrets
+android/local.properties
+android/.gradle/
+android/.cxx/
+android/captures/
+android/key.properties
+key.properties
+*.jks
+*.keystore
+/android/app/debug/
+/android/app/profile/
+/android/app/release/
+
+# Local databases & personal data
+*.db
+*.sqlite
+*.sqlite3
+
+# Keep release APK tracked
+!apk/
+!apk/Ledger.apk
